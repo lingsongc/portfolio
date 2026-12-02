@@ -4,7 +4,7 @@ import { fitProjectAngleToViewport, projectOrbitAngle, narrowProjectLayout } fro
 // Verifies deterministic project angles and viewport safety corrections.
 describe("project orbit geometry", () => {
     it("returns the same angle for the same project", () => {
-        expect(projectOrbitAngle("modulo", 0, 4)).toBe(projectOrbitAngle("modulo", 0, 4));
+        expect(projectOrbitAngle("moddue", 0, 4)).toBe(projectOrbitAngle("moddue", 0, 4));
     });
 
     it("keeps ID-based variation within its allowed range", () => {

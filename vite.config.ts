@@ -24,7 +24,7 @@ export default defineConfig({
             input: {
                 main: "index.html",
                 notFound: "404.html",
-                modulo: "projects/modulo/index.html",
+                moddue: "projects/moddue/index.html",
                 pneurelief: "projects/pneurelief/index.html",
             },
         },
